@@ -1,0 +1,5 @@
+https://wiki.emea.aon.com/spaces/NAAF/pages/288556494/Snyk+-+Application+Security+Testing+Static+Code+Analysis
+
+https://docs.snyk.io/developer-tools/scm-integrations/organization-level-integrations/gitlab
+
+https://aononedevops.visualstudio.com/Affinity%20IT/_git/SnykTemplates
